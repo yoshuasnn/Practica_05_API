@@ -1,4 +1,6 @@
-# Práctica 05 · Consumo de API REST y procesamiento JSON
+# Practica_05_API
+
+## Práctica 05 · Consumo de API REST y procesamiento JSON
 
 Aplicación Flutter que consume servicios REST públicos, convierte las respuestas JSON a
 objetos de dominio y representa los estados de **carga**, **éxito**, **error** y **lista
